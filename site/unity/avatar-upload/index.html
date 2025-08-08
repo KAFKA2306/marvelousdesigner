@@ -1,0 +1,2400 @@
+
+<!doctype html>
+<html lang="ja" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Marvelous DesignerとUnityを使ったVRChat衣装制作の完全初心者向けガイド">
+      
+      
+        <meta name="author" content="VRChat Garment Creation Team">
+      
+      
+        <link rel="canonical" href="https://username.github.io/vrchat-garment-guide/unity/avatar-upload/">
+      
+      
+        <link rel="prev" href="../project-setup/">
+      
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.6.15">
+    
+    
+      
+        <title>アバターアップロード - VRChat衣装制作完全ガイド</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.342714a4.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans+JP:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Noto Sans JP";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  
+
+
+  
+  
+
+<script id="__analytics">function __md_analytics(){function e(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],e("js",new Date),e("config","G-XXXXXXXXXX"),document.addEventListener("DOMContentLoaded",(function(){document.forms.search&&document.forms.search.query.addEventListener("blur",(function(){this.value&&e("event","search",{search_term:this.value})}));document$.subscribe((function(){var t=document.forms.feedback;if(void 0!==t)for(var a of t.querySelectorAll("[type=submit]"))a.addEventListener("click",(function(a){a.preventDefault();var n=document.location.pathname,d=this.getAttribute("data-md-value");e("event","feedback",{page:n,data:d}),t.firstElementChild.disabled=!0;var r=t.querySelector(".md-feedback__note [data-md-value='"+d+"']");r&&(r.hidden=!1)})),t.hidden=!1})),location$.subscribe((function(t){e("config","G-XXXXXXXXXX",{page_path:t.pathname})}))}));var t=document.createElement("script");t.async=!0,t.src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX",document.getElementById("__analytics").insertAdjacentElement("afterEnd",t)}</script>
+  
+    <script>"undefined"!=typeof __md_analytics&&__md_analytics()</script>
+  
+
+    
+    
+    
+  <meta name="google-site-verification" content="2MW4wZaZsAsSzYUYyh514GoRY2nDaBF1VcITV1P3xSk" />
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="pink" data-md-color-accent="pink">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#vrchat" class="md-skip">
+          コンテンツにスキップ
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+      <div data-md-color-scheme="default" data-md-component="outdated" hidden>
+        
+      </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="ヘッダー">
+    <a href="../.." title="VRChat衣装制作完全ガイド" class="md-header__button md-logo" aria-label="VRChat衣装制作完全ガイド" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            VRChat衣装制作完全ガイド
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              アバターアップロード
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="pink" data-md-color-accent="pink"  aria-label="ダークモードに切り替え"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="ダークモードに切り替え" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="pink" data-md-color-accent="pink"  aria-label="ライトモードに切り替え"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="ライトモードに切り替え" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="検索" placeholder="検索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="検索">
+        
+        <button type="reset" class="md-search__icon md-icon" title="クリア" aria-label="クリア" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            検索を初期化
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/username/vrchat-garment-guide" title="リポジトリへ" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8M97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    vrchat-garment-guide
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="タブ" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  ホーム
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../setup/software-check/" class="md-tabs__link">
+          
+  
+  
+  環境設定
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../basics/md-interface/" class="md-tabs__link">
+          
+  
+  
+  基礎知識
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../workflows/avatar-import/" class="md-tabs__link">
+          
+  
+  
+  作業手順
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../garments/t-shirt/" class="md-tabs__link">
+          
+  
+  
+  衣装別制作ガイド
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../physics/fabric-properties.md" class="md-tabs__link">
+          
+  
+  
+  物理設定・最適化
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../project-setup/" class="md-tabs__link">
+          
+  
+  
+  Unity統合
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../resources/useful-links.md" class="md-tabs__link">
+          
+  
+  
+  リソース・参考資料
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="ナビゲーション" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="VRChat衣装制作完全ガイド" class="md-nav__button md-logo" aria-label="VRChat衣装制作完全ガイド" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    VRChat衣装制作完全ガイド
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/username/vrchat-garment-guide" title="リポジトリへ" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8M97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    vrchat-garment-guide
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    ホーム
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    環境設定
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            環境設定
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../setup/software-check/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    ソフトウェア確認
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../setup/md-first-launch/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Marvelous Designer初回起動
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../setup/unity-vrchat-setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unity・VRChat SDK設定
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    基礎知識
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            基礎知識
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../basics/md-interface/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Marvelous Designerインターフェース
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../basics/basic-concepts.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    3Dモデリング基本概念
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../basics/workflow-overview.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    制作工程全体像
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../basics/file-formats.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    ファイル形式の理解
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../basics/terminology.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    専門用語集
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    作業手順
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            作業手順
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../workflows/avatar-import/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    アバターの読み込み
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../workflows/garment-fitting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    衣装のフィッティング
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../workflows/new-garment-creation.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    新規衣装制作手順
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../workflows/common-issues.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    よくある問題と対処
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    衣装別制作ガイド
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            衣装別制作ガイド
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../garments/t-shirt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Tシャツ（初心者向け）
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../garments/skirt.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    スカート
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../garments/dress.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    ドレス
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../garments/casual-wear.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    カジュアル服
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../garments/one-piece.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    ワンピース
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../garments/swimwear.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    水着
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    物理設定・最適化
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            物理設定・最適化
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../physics/fabric-properties.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    布の物理特性設定
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../physics/simulation-settings.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    シミュレーション詳細設定
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../physics/collision-detection.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    衝突検出の調整
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../physics/optimization.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    パフォーマンス最適化
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    Unity統合
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            Unity統合
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../project-setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    Unityプロジェクト設定
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../vrchat-sdk3.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    VRChat SDK3設定
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    アバターアップロード
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    アバターアップロード
+    
+  </span>
+  
+
+      </a>
+      
+        
+
+  
+
+<nav class="md-nav md-nav--secondary" aria-label="このページの内容">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      このページの内容
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      🎯 アップロードプロセス概要
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🎯 アップロードプロセス概要">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#vrchat_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      VRChatアップロードの仕組み
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      🔍 ステップ1: 最終品質チェック
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔍 ステップ1: 最終品質チェック">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      アバター状態の最終確認
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      アバター設定の最終調整
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-vrchat" class="md-nav__link">
+    <span class="md-ellipsis">
+      📤 ステップ2: VRChatへのアップロード
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📤 ステップ2: VRChatへのアップロード">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#build-publish" class="md-nav__link">
+    <span class="md-ellipsis">
+      Build &amp; Publish の実行
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      アバター情報の設定
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      アップロード完了と確認
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-vrchat" class="md-nav__link">
+    <span class="md-ellipsis">
+      🎮 ステップ3: VRChat内での動作テスト
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🎮 ステップ3: VRChat内での動作テスト">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#vrchat_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      VRChatでのアバター選択
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      基本動作の確認
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      👥 ステップ4: 他者との相互確認（オプション）
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="👥 ステップ4: 他者との相互確認（オプション）">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      フレンドとの確認
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      🔧 ステップ5: 問題対処と品質改善
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔧 ステップ5: 問題対処と品質改善">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      よくある問題の対処
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      バージョン管理と改善
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      ✅ 完全達成チェックリスト
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      🎉 プロジェクト完全達成！
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🎉 プロジェクト完全達成！">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      習得したスキルの総まとめ
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      🚀 次の挑戦と継続学習
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🚀 次の挑戦と継続学習">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      スキルアップの方向性
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      推奨次ステップ
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      🔧 継続的なトラブルシューティング
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔧 継続的なトラブルシューティング">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      長期運用での注意点
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_18" class="md-nav__link">
+    <span class="md-ellipsis">
+      📚 参考リソースと継続学習
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 参考リソースと継続学習">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_19" class="md-nav__link">
+    <span class="md-ellipsis">
+      公式リソース
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_20" class="md-nav__link">
+    <span class="md-ellipsis">
+      コミュニティリソース
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_21" class="md-nav__link">
+    <span class="md-ellipsis">
+      💌 最後に
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../testing.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    VRChat内テスト
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    リソース・参考資料
+    
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            リソース・参考資料
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../resources/useful-links.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    有用なリンク集
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../resources/community.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    コミュニティ情報
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../resources/advanced-resources.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    上級者向けリソース
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../resources/update-log.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    更新履歴
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="vrchat">VRChatアバターアップロードとテスト手順<a class="headerlink" href="#vrchat" title="Permanent link">&para;</a></h1>
+<div class="admonition note">
+<p class="admonition-title">ガイド情報</p>
+<p><strong>所要時間</strong>: 約45分 | <strong>難易度</strong>: 初心者向け | <strong>重要度</strong>: 最終ゴール達成</p>
+</div>
+<p><strong>このページの目的</strong>: Unity統合が完了したアバターを実際にVRChatにアップロードし、制作した衣装を着用してVRChat内で動作確認を行います。</p>
+<div class="admonition success">
+<p class="admonition-title">このガイドの最終成果</p>
+<ul>
+<li>✅ 制作した衣装をVRChat内で実際に着用</li>
+<li>✅ 他のユーザーから見える状態での動作確認</li>
+<li>✅ VRChat衣装制作の完全なワークフロー習得</li>
+<li>✅ 「作品を世界に公開する」という達成感</li>
+</ul>
+</div>
+<div class="admonition info">
+<p class="admonition-title">事前準備</p>
+<ul>
+<li><a href="../project-setup/">Unity統合プロジェクト設定</a>が完了済み</li>
+<li>VRChatアカウントでログイン済み</li>
+<li>VRChat Trust Rankが「New User」以上</li>
+<li>Unity内でBuild &amp; Testが成功済み</li>
+</ul>
+</div>
+<h2 id="_1">🎯 アップロードプロセス概要<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<h3 id="vrchat_1">VRChatアップロードの仕組み<a class="headerlink" href="#vrchat_1" title="Permanent link">&para;</a></h3>
+<div class="admonition info">
+<p class="admonition-title">アップロードの全体像</p>
+<p><strong>ローカルテスト → アップロード → 公開確認</strong></p>
+<p><strong>1. 最終確認段階</strong>
+- Unity内での最終チェック
+- Performance基準の確認
+- アバター情報の設定</p>
+<p><strong>2. アップロード段階</strong>
+- VRChat SDK Build &amp; Publish
+- サムネイル画像の設定
+- 公開範囲の選択</p>
+<p><strong>3. 確認段階</strong>
+- VRChat内での動作テスト
+- 他者視点での見た目確認
+- 問題があれば修正・再アップロード</p>
+</div>
+<h2 id="1">🔍 ステップ1: 最終品質チェック<a class="headerlink" href="#1" title="Permanent link">&para;</a></h2>
+<h3 id="_2">アバター状態の最終確認<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h3>
+<div class="admonition example">
+<p class="admonition-title">ステップ 1-1: Unity内での最終チェック</p>
+<p><strong>見た目の最終確認</strong>:
+1. <strong>Scene View</strong> でアバターを360度確認
+2. 衣装のフィット感が良好であることを確認
+3. マテリアルとテクスチャが正しく表示されているか確認
+4. 不自然な貫通や浮きがないことを確認</p>
+<p><strong>Animation確認</strong>:
+1. <strong>Scene View</strong> でアバターを選択
+2. <strong>Inspector</strong> → <strong>Animator</strong> の状態確認
+3. 基本ポーズで不自然な変形がないことを確認</p>
+</div>
+<div class="admonition example">
+<p class="admonition-title">ステップ 1-2: VRChat SDK性能評価</p>
+<p><strong>Performance Ratingの確認</strong>:
+1. <strong>「VRChat SDK」</strong> → <strong>「Show Control Panel」</strong>
+2. <strong>「Builder」</strong> タブでアバターを選択
+3. <strong>Performance Rating</strong> を確認：</p>
+<p><strong>PC版の基準</strong>:
+- <strong>Excellent</strong>: 緑色 - 全ての項目が推奨範囲内
+- <strong>Good</strong>: 黄色 - ほぼ推奨範囲内
+- <strong>Medium</strong>: オレンジ色 - やや重い
+- <strong>Poor</strong>: 赤色 - 最適化が必要</p>
+<p><strong>Quest版対応の場合</strong>:
+- より厳格な基準（ポリゴン数7,500以下など）
+- Quest対応が不要な場合はPC版基準でOK</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Performance評価について</p>
+<p>「Poor」評価でもアップロードは可能ですが、他のユーザーからアバターが見えなくなる可能性があります。「Good」以上を目指しましょう。</p>
+</div>
+<h3 id="_3">アバター設定の最終調整<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
+<div class="admonition example">
+<p class="admonition-title">ステップ 1-3: Avatar Descriptor最終設定</p>
+<p><strong>重要設定の確認</strong>:
+1. <strong>View Position</strong> が適切に設定されているか
+   - アバターの目の位置に緑の球がある
+   - 高さ: 1.6〜1.8m程度が一般的
+2. <strong>Lip Sync</strong> が設定されているか
+   - Jaw Bone が正しく選択されている
+3. <strong>Eye Look</strong> の設定（オプション）
+   - 目の動きを自然にしたい場合</p>
+<p><strong>アニメーション設定</strong>:
+- <strong>Playable Layers</strong> はデフォルトのままでOK
+- 特別な動作が不要であれば変更不要</p>
+</div>
+<h2 id="2-vrchat">📤 ステップ2: VRChatへのアップロード<a class="headerlink" href="#2-vrchat" title="Permanent link">&para;</a></h2>
+<h3 id="build-publish">Build &amp; Publish の実行<a class="headerlink" href="#build-publish" title="Permanent link">&para;</a></h3>
+<div class="admonition example">
+<p class="admonition-title">ステップ 2-1: アップロード開始</p>
+<p><strong>Build &amp; Publish実行</strong>:
+1. VRChat SDK Control Panel で <strong>「Builder」</strong> タブ
+2. アップロードしたいアバターが選択されていることを確認
+3. <strong>「Build &amp; Publish for Windows」</strong> をクリック
+4. ビルドプロセスが開始されます（2-5分程度）</p>
+<p><strong>ビルド中の確認事項</strong>:
+- Console Window でエラーが出ていないか
+- プログレスバーが正常に進行しているか
+- Unity がフリーズしていないか</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">ビルド時間について</p>
+<p>初回ビルドは時間がかかりますが、2回目以降は短縮されます。気長にお待ちください。</p>
+</div>
+<h3 id="_4">アバター情報の設定<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
+<div class="admonition example">
+<p class="admonition-title">ステップ 2-2: アップロード情報入力</p>
+<p><strong>ビルド完了後に表示される設定画面</strong>:</p>
+<p><strong>基本情報</strong>:
+1. <strong>Avatar Name</strong>: わかりやすい名前を入力
+   - 例: 「MyAvatar_Tshirt」「カジュアル衣装_v1」
+2. <strong>Description</strong>: 簡単な説明を入力
+   - 例: 「手作りTシャツを着用したアバター」</p>
+<p><strong>サムネイル画像</strong>:
+1. <strong>「Take Picture」</strong> をクリック
+2. アバターが良く見える角度に調整
+3. 写真を撮影（VRChat内で表示されるアイコンになります）
+4. 気に入らない場合は <strong>「Retake」</strong> で撮り直し</p>
+</div>
+<div class="admonition example">
+<p class="admonition-title">ステップ 2-3: 公開設定と最終確認</p>
+<p><strong>公開範囲の設定</strong>:
+1. <strong>「Visibility」</strong> 設定：
+   - <strong>Private</strong>: 自分だけ使用可能（推奨・初回）
+   - <strong>Friends</strong>: フレンドも使用可能
+   - <strong>Public</strong>: 誰でも使用可能</p>
+<p><strong>最終確認</strong>:
+1. アバター名、説明が正しいか確認
+2. サムネイル画像が適切か確認
+3. <strong>「Upload」</strong> ボタンをクリック</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">初回は Private を推奨</p>
+<p>最初は「Private」でアップロードし、動作確認後に公開範囲を広げることをお勧めします。</p>
+</div>
+<h3 id="_5">アップロード完了と確認<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
+<div class="admonition example">
+<p class="admonition-title">ステップ 2-4: アップロード完了の確認</p>
+<p><strong>アップロード成功の確認</strong>:
+1. アップロード完了のメッセージが表示されます
+2. VRChat Web サイトにアバターが追加されます
+3. VRChatアプリから新しいアバターが選択可能になります</p>
+<p><strong>アップロード失敗の場合</strong>:
+- エラーメッセージを確認
+- 一般的な原因：ネットワーク接続、アカウント権限
+- しばらく時間をおいて再試行</p>
+</div>
+<h2 id="3-vrchat">🎮 ステップ3: VRChat内での動作テスト<a class="headerlink" href="#3-vrchat" title="Permanent link">&para;</a></h2>
+<h3 id="vrchat_2">VRChatでのアバター選択<a class="headerlink" href="#vrchat_2" title="Permanent link">&para;</a></h3>
+<div class="admonition example">
+<p class="admonition-title">ステップ 3-1: VRChatアプリでの確認</p>
+<p><strong>VRChatを起動してアバター確認</strong>:
+1. <strong>VRChat</strong> アプリケーションを起動
+2. ログイン完了後、<strong>「Avatars」</strong> メニューを開く
+3. <strong>「Mine」</strong> タブで自分のアバター一覧を確認
+4. アップロードした新しいアバターが表示されることを確認</p>
+<p><strong>アバターの選択</strong>:
+1. 新しくアップロードしたアバターをクリック
+2. <strong>「Change to Avatar」</strong> で着用
+3. アバターが切り替わることを確認</p>
+</div>
+<div class="admonition success">
+<p class="admonition-title">アバター着用成功！</p>
+<p>この瞬間、あなたが制作した衣装を実際にVRChatで着用することができました！</p>
+</div>
+<h3 id="_6">基本動作の確認<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
+<div class="admonition example">
+<p class="admonition-title">ステップ 3-2: 基本動作テスト</p>
+<p><strong>自分視点での確認</strong>:
+1. <strong>歩行</strong>: 移動時の衣装の動きを確認
+2. <strong>手の動き</strong>: 手を上げたり動かしたりして確認
+3. <strong>ジャンプ</strong>: ジャンプ時の衣装の挙動を確認
+4. <strong>座る</strong>: 椅子などに座った時の様子を確認</p>
+<p><strong>表情・動作の確認</strong>:
+1. <strong>Expression Menu</strong> で表情を変えてみる
+2. <strong>Emote</strong> で踊りやポーズを試してみる
+3. 衣装が不自然に動いていないか確認</p>
+</div>
+<div class="admonition example">
+<p class="admonition-title">ステップ 3-3: 鏡での外観確認</p>
+<p><strong>鏡を使った外観チェック</strong>:
+1. VRChat内の鏡がある場所に移動
+2. 鏡で自分のアバターを色々な角度から確認：
+   - 正面、側面、背面の見た目
+   - 衣装のフィット感
+   - 色や質感の見え方
+   - 不自然な部分がないか</p>
+<p><strong>スクリーンショット撮影</strong>（記念に）:
+1. <strong>「Camera」</strong> メニューを開く
+2. 良い角度でスクリーンショットを撮影
+3. 制作過程の記録として保存</p>
+</div>
+<h2 id="4">👥 ステップ4: 他者との相互確認（オプション）<a class="headerlink" href="#4" title="Permanent link">&para;</a></h2>
+<h3 id="_7">フレンドとの確認<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h3>
+<div class="admonition example">
+<p class="admonition-title">ステップ 4-1: 他者視点での確認</p>
+<p><strong>可能であれば実施</strong>:
+1. <strong>フレンドとの待ち合わせ</strong>: VRChat内でフレンドと合流
+2. <strong>相互確認</strong>: お互いのアバターを確認し合う
+3. <strong>動作確認</strong>: 一緒に動いて衣装の動きを確認
+4. <strong>フィードバック</strong>: 気づいた点があれば情報共有</p>
+<p><strong>確認ポイント</strong>:
+- 他の人から見た時の見た目
+- 動作時の衣装の自然さ
+- テクスチャやマテリアルの表示状況</p>
+</div>
+<div class="admonition info">
+<p class="admonition-title">一人でも大丈夫</p>
+<p>フレンドがいない場合でも、鏡での確認で十分品質チェックは可能です。無理に他者との確認は不要です。</p>
+</div>
+<h2 id="5">🔧 ステップ5: 問題対処と品質改善<a class="headerlink" href="#5" title="Permanent link">&para;</a></h2>
+<h3 id="_8">よくある問題の対処<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h3>
+<div class="admonition example">
+<p class="admonition-title">ステップ 5-1: 見つかった問題への対処</p>
+<p><strong>衣装の動きが不自然な場合</strong>:
+1. Unity に戻って物理設定を調整
+2. Marvelous Designer で布の設定を見直し
+3. 再エクスポート → Unity統合 → 再アップロード</p>
+<p><strong>見た目に問題がある場合</strong>:
+1. マテリアル設定をUnityで調整
+2. テクスチャの品質や色を修正
+3. 必要に応じてMarvelous Designerで色を調整</p>
+<p><strong>パフォーマンス問題の場合</strong>:
+1. ポリゴン数の削減を検討
+2. テクスチャサイズの最適化
+3. 不要なマテリアルの統合</p>
+</div>
+<h3 id="_9">バージョン管理と改善<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h3>
+<div class="admonition example">
+<p class="admonition-title">ステップ 5-2: 継続的改善</p>
+<p><strong>バージョン管理の実践</strong>:
+1. <strong>問題点をメモ</strong>: 発見した問題点をリスト化
+2. <strong>改善版の制作</strong>: Unity/Marvelous Designerで修正
+3. <strong>新バージョンアップロード</strong>: 「v2」として別アバター作成</p>
+<p><strong>改善のサイクル</strong>:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>制作 → テスト → 問題発見 → 修正 → 再テスト → 完成
+</code></pre></div></p>
+</div>
+<h2 id="_10">✅ 完全達成チェックリスト<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h2>
+<div class="admonition note">
+<p class="admonition-title">VRChat衣装制作プロジェクト完全達成チェック</p>
+<p><strong>アップロード関連</strong>:
+- [ ] Unity内でBuild &amp; Publishが成功した
+- [ ] VRChatにアバターが正常にアップロードされた
+- [ ] サムネイル画像が適切に設定された
+- [ ] アバター名と説明が適切に入力された</p>
+<p><strong>VRChat内動作確認</strong>:
+- [ ] VRChat内でアバターを選択・着用できた
+- [ ] 基本動作（歩行、手の動き）が正常
+- [ ] 鏡で外観を確認し、満足のいく仕上がり
+- [ ] 衣装が想定通りに動作している</p>
+<p><strong>品質確認</strong>:
+- [ ] Performance Ratingが「Good」以上
+- [ ] 他者から見ても問題のない外観
+- [ ] 不自然な貫通や浮きがない
+- [ ] マテリアルと色が適切に表示</p>
+<p><strong>プロジェクト管理</strong>:
+- [ ] Unity プロジェクトが適切に保存されている
+- [ ] 必要に応じて改善点をメモした
+- [ ] バックアップが作成されている</p>
+</div>
+<h2 id="_11">🎉 プロジェクト完全達成！<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h2>
+<h3 id="_12">習得したスキルの総まとめ<a class="headerlink" href="#_12" title="Permanent link">&para;</a></h3>
+<div class="admonition success">
+<p class="admonition-title">VRChat衣装制作マスター達成！</p>
+<p><strong>あなたが習得したスキル</strong>:</p>
+<p><strong>🎨 デザインスキル</strong>
+- アバターに適した衣装設計
+- VRChatでの見た目を考慮したデザイン
+- 機能性と美観のバランス</p>
+<p><strong>🛠️ 技術スキル</strong>
+- Marvelous Designer での衣装制作
+- Unity でのアバター統合
+- VRChat SDK3 の操作
+- FBXファイルの取り扱い</p>
+<p><strong>⚙️ 最適化スキル</strong>
+- VRChatパフォーマンス基準の理解
+- ポリゴン数・テクスチャ最適化
+- 効率的なワークフローの確立</p>
+<p><strong>🧪 品質管理スキル</strong>
+- 多段階での品質チェック
+- 問題発見と解決能力
+- バージョン管理とファイル整理</p>
+<p><strong>🌐 実用化スキル</strong>
+- VRChatでの実際の運用
+- コミュニティでの作品公開
+- 継続的な改善とメンテナンス</p>
+</div>
+<h2 id="_13">🚀 次の挑戦と継続学習<a class="headerlink" href="#_13" title="Permanent link">&para;</a></h2>
+<h3 id="_14">スキルアップの方向性<a class="headerlink" href="#_14" title="Permanent link">&para;</a></h3>
+<div class="admonition info">
+<p class="admonition-title">今後の学習選択肢</p>
+<p><strong>1. 制作技術の向上</strong>
+- より複雑な衣装（ドレス、スカートなど）への挑戦
+- 高度な物理設定とダイナミクス
+- テクスチャペイントとマテリアル作成</p>
+<p><strong>2. Unity技術の深化</strong>
+- Animation Override の活用
+- Expression Menu での衣装切り替え
+- Shader 作成とカスタマイズ</p>
+<p><strong>3. VRChatコミュニティへの参加</strong>
+- 作品の公開と フィードバック収集
+- 他のクリエイターとの交流
+- コラボレーション作品の制作</p>
+<p><strong>4. プロフェッショナル展開</strong>
+- 委託制作の受託
+- オリジナルブランドの展開
+- 教育コンテンツの作成</p>
+</div>
+<h3 id="_15">推奨次ステップ<a class="headerlink" href="#_15" title="Permanent link">&para;</a></h3>
+<p><a class="md-button md-button--primary" href="../garments/dress.md">より複雑な衣装制作に挑戦 →</a></p>
+<p><a class="md-button" href="../physics/fabric-properties.md">衣装物理学を深く学ぶ →</a></p>
+<p><a class="md-button" href="../resources/community.md">コミュニティ情報を見る →</a></p>
+<h2 id="_16">🔧 継続的なトラブルシューティング<a class="headerlink" href="#_16" title="Permanent link">&para;</a></h2>
+<h3 id="_17">長期運用での注意点<a class="headerlink" href="#_17" title="Permanent link">&para;</a></h3>
+<details class="question">
+<summary>「アップロードしたアバターが見えない」</summary>
+<p><strong>対処法</strong>:</p>
+<ol>
+<li><strong>Avatar Display設定の確認</strong>:</li>
+<li>VRChat設定で他者のアバター表示が適切か確認</li>
+<li>
+<p>Performance設定で表示制限がかかっていないか確認</p>
+</li>
+<li>
+<p><strong>アバター再選択</strong>:</p>
+</li>
+<li>一度別のアバターに変更してから再度選択</li>
+<li>VRChatアプリの再起動</li>
+</ol>
+</details>
+<details class="question">
+<summary>「衣装が時々おかしく表示される」</summary>
+<p><strong>対処法</strong>:</p>
+<ol>
+<li><strong>ネットワーク問題</strong>:</li>
+<li>インターネット接続を確認</li>
+<li>
+<p>VRChatサーバーの状況を確認</p>
+</li>
+<li>
+<p><strong>キャッシュクリア</strong>:</p>
+</li>
+<li>VRChatのキャッシュをクリア</li>
+<li>アバターデータの再ダウンロード</li>
+</ol>
+</details>
+<details class="question">
+<summary>「新しいバージョンをアップロードしたい」</summary>
+<p><strong>対処法</strong>:</p>
+<ol>
+<li><strong>既存アバターの更新</strong>:</li>
+<li>同じ名前でアップロードすると上書き更新</li>
+<li>
+<p>新しい名前だと新規アバターとして追加</p>
+</li>
+<li>
+<p><strong>バージョン管理</strong>:</p>
+</li>
+<li>「v1」「v2」などをアバター名に含める</li>
+<li>古いバージョンは削除するか非公開に</li>
+</ol>
+</details>
+<h2 id="_18">📚 参考リソースと継続学習<a class="headerlink" href="#_18" title="Permanent link">&para;</a></h2>
+<h3 id="_19">公式リソース<a class="headerlink" href="#_19" title="Permanent link">&para;</a></h3>
+<p><strong>VRChat公式ドキュメント</strong>:
+- VRChat Creator Documentation: 最新のSDK情報
+- VRChat Community Guidelines: コミュニティルール
+- VRChat Performance Guidelines: パフォーマンス基準</p>
+<p><strong>Unity公式リソース</strong>:
+- Unity Learn: 無料の学習コンテンツ
+- Unity Documentation: 機能の詳細説明
+- Unity Asset Store: 便利なツールとアセット</p>
+<h3 id="_20">コミュニティリソース<a class="headerlink" href="#_20" title="Permanent link">&para;</a></h3>
+<p><strong>日本語コミュニティ</strong>:
+- VRChat 日本語 Discord: 情報交換とサポート
+- Twitter ハッシュタグ: #VRChat #VRChat衣装制作
+- YouTube チュートリアル: 視覚的な学習コンテンツ</p>
+<div class="admonition success">
+<p class="admonition-title">おめでとうございます！</p>
+<p>あなたは今、VRChat衣装制作の完全なワークフローをマスターしました。この知識とスキルを基に、更なる創作活動を楽しんでください。</p>
+<p>VRChatの世界で、あなたの作品が多くの人に愛されることを願っています！</p>
+</div>
+<h2 id="_21">💌 最後に<a class="headerlink" href="#_21" title="Permanent link">&para;</a></h2>
+<p><strong>このプロジェクトを完了したあなたへ</strong>:</p>
+<p>VRChat衣装制作の旅はここから始まります。今回学んだ基礎技術を土台に、あなただけの独創的な衣装を制作し、VRChatコミュニティに新たな価値を提供してください。</p>
+<p>制作過程で困った時は、いつでもこのガイドに戻って確認してください。そして、あなたの作品や経験を他の初心者と共有することで、コミュニティ全体の発展に貢献していただければ幸いです。</p>
+<p><strong>素晴らしい創作活動を！</strong> 🎨✨</p>
+
+
+
+
+
+
+
+  
+    
+  
+  
+
+
+  <aside class="md-source-file">
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="最終更新日">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2025年8月8日 23:31:26 JST">2025年8月8日</span>
+  </span>
+
+    
+    
+    
+    
+  </aside>
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  ページトップへ戻る
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2024-2025 VRChat Garment Creation Guide
+    </div>
+  
+  
+</div>
+      
+        <div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://github.com/username/vrchat-garment-guide" target="_blank" rel="noopener" title="GitHub Repository" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8M97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      <script id="__config" type="application/json">{"base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "toc.integrate", "search.highlight", "search.suggest", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.d50fe291.min.js", "tags": null, "translations": {"clipboard.copied": "\u30b3\u30d4\u30fc\u3057\u307e\u3057\u305f", "clipboard.copy": "\u30af\u30ea\u30c3\u30d7\u30dc\u30fc\u30c9\u3078\u30b3\u30d4\u30fc", "search.result.more.one": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3082\u30461\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.more.other": "\u3053\u306e\u30da\u30fc\u30b8\u5185\u306b\u3042\u3068#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.none": "\u4f55\u3082\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3067\u3057\u305f", "search.result.one": "1\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.other": "#\u4ef6\u898b\u3064\u304b\u308a\u307e\u3057\u305f", "search.result.placeholder": "\u691c\u7d22\u30ad\u30fc\u30ef\u30fc\u30c9\u3092\u5165\u529b\u3057\u3066\u304f\u3060\u3055\u3044", "search.result.term.missing": "\u691c\u7d22\u306b\u542b\u307e\u308c\u306a\u3044", "select.version": "\u30d0\u30fc\u30b8\u30e7\u30f3\u5207\u308a\u66ff\u3048"}, "version": {"default": "latest", "provider": "mike"}}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.56ea9cef.min.js"></script>
+      
+        <script src="../../javascripts/extra.js"></script>
+      
+    
+  </body>
+</html>
