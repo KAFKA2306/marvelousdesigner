@@ -34,3 +34,5 @@ Thumbs.db
 
 # Logs
 *.log
+# Machine-local Claude Code settings (personal permissions and MCP enablement)
+.claude/settings.local.json
